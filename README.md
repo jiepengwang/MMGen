@@ -1,5 +1,7 @@
 # MMGen: Unified Multi-modal Image Generation and Understanding in One Go
 
+### TVCG 2026
+
 In this paper, we introduce MMGen, a unified framework that integrates
 multiple generative tasks into a single diffusion model, more importantly, in
 one diffusion process. This includes: (1) multi-modal category-conditioned
